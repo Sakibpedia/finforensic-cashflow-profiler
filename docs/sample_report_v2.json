@@ -1,0 +1,34 @@
+{
+  "summary": "1 periods",
+  "profile": [
+    {
+      "period": "2026-01",
+      "inflow": 11000.0,
+      "outflow": 10150.0,
+      "net": 850.0
+    }
+  ],
+  "concentrated_periods": [],
+  "ml_risk": {
+    "summary": "4 ML scores",
+    "scores": [
+      {
+        "index": 0,
+        "risk": 0.6933
+      },
+      {
+        "index": 1,
+        "risk": 0.7947
+      },
+      {
+        "index": 2,
+        "risk": 0.7788
+      },
+      {
+        "index": 3,
+        "risk": 0.7788
+      }
+    ]
+  },
+  "run_id": 1
+}
